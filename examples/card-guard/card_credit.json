@@ -1,0 +1,7 @@
+{
+  "total_credit_usd": 30.0,
+  "extra_credit_usd": 0.0,
+  "reserve_usd": 1.0,
+  "probe_cap_usd": 2.0,
+  "note": "Template. total_credit_usd and extra_credit_usd are the credit you were granted (see your Modal dashboard); credit left is their sum minus the metered cost of `modal billing summary`. A run whose cap is probe_cap_usd or more must leave reserve_usd of the credit untouched. Copy this file to ~/.config/benchwarden/ (or the directory BENCHWARDEN_CARD_DIR names) and edit the figures."
+}

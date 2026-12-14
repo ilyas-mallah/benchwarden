@@ -1,0 +1,4 @@
+{
+  "billed_usd": 0.0,
+  "note": "Template. The amount your card had already been charged this month when you wrote this file (the billed column of `modal billing summary`). The guard refuses a paid start whenever the live billed figure is above it."
+}

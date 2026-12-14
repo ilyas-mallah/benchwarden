@@ -1,0 +1,28 @@
+[project]
+name = "benchwarden"
+version = "0.1.0"
+description = "Fair, capped GPU benchmarks on Modal: bake-offs, interleaved A/B with a noise aware verdict, a shared spend ledger, the Halo benchmark stages"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Ilyas Mallah" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+modal = ["modal>=1.6,<2"]
+mcp = ["mcp>=2"]
+test = ["pytest", "pytest-xdist"]
+
+[project.scripts]
+benchwarden = "benchwarden.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["benchwarden"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
